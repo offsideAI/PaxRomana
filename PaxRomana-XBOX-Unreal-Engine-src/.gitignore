@@ -1,0 +1,10 @@
+# Unreal Engine build products and caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.xcworkspace
+*.sln
+# the rules test
+Tests/build/
