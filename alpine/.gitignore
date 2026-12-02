@@ -1,0 +1,5 @@
+# the flight's individual frames (about 1.7 GB) and render logs; the finished video is renders/drone_flight.mp4
+renders/frames/
+renders/*.log
+# Blender's automatic backup copies
+*.blend1

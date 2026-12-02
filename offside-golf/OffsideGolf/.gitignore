@@ -1,0 +1,6 @@
+# Godot's import cache, the Android build template it unpacks, and what gets built
+.godot/
+android/
+build/
+# the Meta OpenXR plugin (49 MB of binaries): fetched by tools/get_plugin.sh
+addons/godotopenxrvendors/
